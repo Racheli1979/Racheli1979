@@ -16,6 +16,7 @@ Software developer with 1.5 years of hands-on experience building web applicatio
 ## 🚀 Featured Projects
 
 ### 🤖 Desktop AI Automation
+
 An AI-powered Windows desktop application built with Python that combines two agents for work activity tracking and intelligent meeting preparation.
 
 - Integrated OpenAI API and LLM-based meeting classification.
@@ -28,6 +29,7 @@ An AI-powered Windows desktop application built with Python that combines two ag
 🔗 [View Repository](https://github.com/Racheli1979/Desktop-Ai-Automation)
 
 ### 🔐 Table Management & Information Security
+
 A web application developed as part of a project at the Ministry of Education, focusing on secure data access and permission management.
 
 - Developed a layered backend using ASP.NET Core and .NET 8.
@@ -40,6 +42,7 @@ A web application developed as part of a project at the Ministry of Education, f
 🔗 [View Repository](https://github.com/Racheli1979/TableManagement)
 
 ### 🚁 SkyPath — Drone Management System
+
 A web-based system for drone flight management, combining a modern frontend with backend APIs and monitoring tools.
 
 - Developed frontend functionality using React and TypeScript.
@@ -47,6 +50,20 @@ A web-based system for drone flight management, combining a modern frontend with
 - Worked with Grafana, Cesium, Docker, and CI/CD workflows.
 
 **Technologies:** React, TypeScript, Python, FastAPI, MongoDB, Grafana, Cesium, Docker
+
+### 🗄️ DB Change Tracker
+
+A desktop application for tracking and managing database changes in Oracle schemas, featuring secure database connections and encrypted credential storage.
+
+- Developed a desktop application using Python, FastAPI, and pywebview.
+- Implemented secure credential encryption and local storage using Fernet.
+- Integrated Oracle database connectivity and connection validation.
+- Built a desktop login interface with saved connection management.
+- Packaged the application for Windows distribution using PyInstaller.
+
+**Technologies:** Python, FastAPI, Oracle, oracledb, pywebview, Cryptography (Fernet), HTML, CSS, PyInstaller
+
+🔗 [View Repository](https://github.com/Racheli1979/DB-Change-Tracker)
 
 ## 🎯 Areas of Interest
 
